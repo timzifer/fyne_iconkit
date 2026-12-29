@@ -1,6 +1,10 @@
 # fyne_iconkit
 
 [![CI](https://github.com/timzifer/fyne_iconkit/actions/workflows/ci.yml/badge.svg)](https://github.com/timzifer/fyne_iconkit/actions/workflows/ci.yml)
+[![Go Reference](https://pkg.go.dev/badge/github.com/timzifer/fyne_iconkit.svg)](https://pkg.go.dev/github.com/timzifer/fyne_iconkit)
+[![Release](https://img.shields.io/github/v/release/timzifer/fyne_iconkit?sort=semver)](https://github.com/timzifer/fyne_iconkit/releases)
+[![Go version](https://img.shields.io/github/go-mod/go-version/timzifer/fyne_iconkit)](go.mod)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Shared runtime and code generator behind the [Fyne](https://fyne.io) icon packages
 
